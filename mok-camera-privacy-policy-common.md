@@ -1,13 +1,13 @@
 # Mok Camera 개인정보 처리방침
 
-[English](#mok-camera-privacy-policy) · 2026년 12월 29일 시행
+[English](#mok-camera-privacy-policy) · 2026년 12월 30일 시행
 
 Mok Camera(앱 표시 이름 Mok)는 Junsu Park이 제공하는 iPhone 카메라 앱입니다. 계정을 만들지 않고 촬영하고 편집할 수 있습니다. **개발자는 앱을 통해 사용자의 개인정보를 수집하거나 판매하지 않으며, 광고나 앱 간 추적에 사용하지 않습니다.** 앱에 타사 광고·분석 SDK를 사용하지 않습니다.
 
 ## 기기에서 처리하는 정보
 
 - **카메라와 마이크** — 미리보기, 사진과 영상 촬영에 카메라를 사용합니다. 영상에 소리를 녹음할 때 마이크를 사용합니다.
-- **사진과 파일** — 허용한 범위에서 사진과 영상을 저장하고, 열람·공유하거나 즐겨찾기와 삭제 요청을 처리합니다. 사진에는 촬영 시각, 기종, 렌즈와 노출 등 촬영 정보가 들어갈 수 있습니다. 프리셋, 색상 변환 파일(LUT), 사용자 지정 셔터음, 촬영 설정과 클립 정보는 기기에서 처리합니다.
+- **사진과 파일** — 허용한 범위에서 사진과 영상을 저장하고 보여 줍니다. 사용자가 선택한 사진과 영상을 공유하거나 삭제할 수 있습니다. 사진에는 촬영 시각, 기종, 렌즈와 노출 등 촬영 정보가 들어갈 수 있습니다. 프리셋, 색상 변환 파일(LUT), 사용자 지정 셔터음, 촬영 설정과 클립 정보는 기기에서 처리합니다.
 - **위치** — 잠금 해제 상태의 카메라에서는 위치 저장 설정이 기본으로 켜져 있습니다. iOS에서 위치 접근을 허용한 경우에만 앱 사용 중 얻은 최근 위치를 새 사진에 기록할 수 있습니다. 위치를 허용하지 않아도 촬영할 수 있습니다. 사진 정보에서 지도를 표시하거나 지도 앱을 열 때 Apple 지도 서비스가 사용될 수 있습니다.
 - **기기 움직임** — 기울기와 방향을 읽어 화면의 조작 버튼과 수평·수직계를 표시합니다.
 
@@ -33,14 +33,14 @@ iPhone 설정에서 카메라, 마이크, 사진, 위치, 로컬 네트워크 �
 
 # Mok Camera Privacy Policy
 
-Effective December 29, 2026
+Effective December 30, 2026
 
 Mok Camera, shown as Mok on your device, is an iPhone camera app by Junsu Park. You can shoot and edit without an account. **The developer does not collect or sell personal data through the app, use it for advertising, or track you across apps.** Mok does not integrate third-party advertising or analytics SDKs.
 
 ## What the app processes on your device
 
 - **Camera and microphone.** The camera provides the viewfinder and captures photos and videos. The microphone records sound when you record video with audio.
-- **Photos and files.** With your permission, Mok saves, displays and shares media and handles requests to favorite or delete items. Photos can include capture time, camera model, lens and exposure information. Mok processes presets, color lookup tables, custom shutter sounds, camera settings and clip details on your device.
+- **Photos and files.** With your permission, Mok saves and displays photos and videos. You can share or delete the items you select. Photos can include capture time, camera model, lens and exposure information. Mok processes presets, color lookup tables, custom shutter sounds, camera settings and clip details on your device.
 - **Location.** Location tagging is on by default in the unlocked app. Mok can add a recent location to new photos only while tagging is on and iOS allows location access. You can shoot without location access. Viewing a photo’s map or opening it in Maps may use Apple Maps services.
 - **Motion.** Device orientation and tilt readings position controls and drive the horizontal and vertical levels.
 
